@@ -1,0 +1,12 @@
+The battery's 12 v to L298's 12v pin in 
+The battery's GND to L298's GND pin in.
+The BO motor's 1st terminal wire to OUTPUT 1.
+The BO motor's 2nd terminal wire to OUTPUT 2. 
+The BO motor's 3rd terminal wire to OUTPUT 3.
+The BO motor's 4rth terminal wire to OUTPUT 4.
+The L298's IN1 to 5V.
+The L298's IN2 to GND.
+The L298's IN3 leave freely no need  to connect wire.
+The L298's IN4 to 5V.
+This is the whole wiring of the circuit to run it forward with th ehelp of L298 without using any microcontroller.
+The circuit's image is in Readme you can see from there , to do easily.
