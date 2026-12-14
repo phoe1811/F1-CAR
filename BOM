@@ -1,0 +1,9 @@
+## Bill of materials
+
+| Component | Quantity | Purpose | Est. Unit Price (INR) | Total (INR) |
+| :--- | :---: | :--- | :---: | :---: |
+| 12V battery | 1 | Main power source | ₹450 | ₹450 |
+| L298N motor driver module | 1 | Dual DC motor control | ₹140 | ₹140 |
+| BO geared DC motor | 2 | Drivetrain | ₹65 | ₹130 |
+| Jumper wires (M-M / M-F) | 10–12 | Power and logic connections | ₹50 (pack of 40) | ₹50 |
+| **Total Estimated Cost** | | | | **₹770** |
